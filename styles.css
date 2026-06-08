@@ -1,0 +1,40 @@
+
+*{box-sizing:border-box}
+body{
+margin:0;color:white;font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+background:#050505;overflow-x:hidden;
+}
+.bg{
+position:fixed;inset:0;
+background:
+radial-gradient(circle at top,#5a0f0f 0%,transparent 35%),
+radial-gradient(circle at bottom,#8a6a22 0%,transparent 25%),
+#050505;
+filter:blur(0px);
+z-index:-1;
+}
+.hero{padding:70px 24px 30px;text-align:center}
+.logo{font-size:54px;font-weight:800;letter-spacing:6px}
+.tag{font-size:30px;font-weight:700;margin-top:8px}
+.sub{opacity:.8}
+.card{
+margin:18px;
+padding:24px;
+border-radius:24px;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,215,0,.15);
+box-shadow:0 0 40px rgba(255,215,0,.08);
+}
+.command-card{text-align:center}
+.quote{font-size:38px;font-weight:800;margin:20px 0}
+button{
+background:linear-gradient(90deg,#7a1212,#caa24a);
+border:none;color:white;padding:14px 22px;border-radius:12px;font-weight:700
+}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px}
+.widget{
+padding:18px;margin:12px 0;border-radius:18px;background:black;border:1px solid #444;
+font-weight:800;text-align:center;font-size:22px
+}
+.small{font-size:12px;opacity:.8}
